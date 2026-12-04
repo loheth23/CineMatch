@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch | Discover Your Next Movie</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="logo">Cine<span>Match</span></a>
+
+        <div class="nav-links">
+            <a href="#explore">Explore</a>
+            <a href="#recommendationSection">Recommendations</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">YOUR PERSONAL MOVIE DISCOVERY ENGINE</span>
+
+            <h1>Find movies you'll <span>love.</span></h1>
+
+            <p>
+                Discover your next favourite movie with intelligent
+                recommendations powered by machine learning.
+            </p>
+
+            <div class="search-container">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for a movie..."
+                    autocomplete="off"
+                >
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="explore">
+            <div class="section-header">
+                <div>
+                    <span class="section-label">DISCOVER</span>
+                    <h2>Explore Movies</h2>
+                </div>
+
+                <p id="movieCount">Loading movies...</p>
+            </div>
+
+            <div id="movieGrid" class="movie-grid"></div>
+        </section>
+
+        <section id="recommendationSection">
+            <div class="section-header recommendation-heading">
+                <div>
+                    <span class="section-label">PICKED FOR YOU</span>
+                    <h2>Similar Movies</h2>
+                    <p id="selectedMovie"></p>
+                </div>
+
+                <p id="recommendationCount"></p>
+            </div>
+
+            <div id="recommendationGrid" class="movie-grid"></div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <h2>Cine<span>Match</span></h2>
+        <p>Discover. Explore. Watch.</p>
+        <p class="copyright">Powered by Machine Learning</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+</html>
